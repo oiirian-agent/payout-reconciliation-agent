@@ -1,0 +1,10 @@
+.env
+.env.*
+!.env.example
+__pycache__/
+traces/
+*.pyc
+.venv/
+LOG.md
+DEV_POST_DRAFT.md
+screenshots/*-full.png

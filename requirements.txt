@@ -1,0 +1,4 @@
+# Optional: only needed for a REAL Sentry run (SENTRY_DSN set).
+# The agent runs on the Python standard library alone without this,
+# writing a local simulated trace JSON instead.
+sentry-sdk>=2.0,<3.0
